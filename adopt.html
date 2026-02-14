@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawfect - Pet Adoption</title>
+  <link rel="stylesheet" href="adopt.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kolker+Brush&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="mobile-nav.css">
+  <link rel="stylesheet" href="mobile-layout.css">
+  <style>
+    /* Base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, Roboto, Helvetica, sans-serif;
+    }
+
+    /* Hero Banner Section */
+    .hero-banner1 {
+      background-color: rgba(236, 252, 213, 1);
+      align-self: stretch;
+      /* overflow: hidden; Removed to allow mobile menu dropdown */
+    }
+
+    .hero-banner1 {
+      max-width: 100%;
+      margin-right: 5px;
+      padding-left: 20px;
+    }
+
+    /* Force header container to column with absolute header */
+    .hero-banner1 .container {
+      flex-direction: column;
+      align-items: stretch;
+      position: relative;
+      padding-top: 80px;
+    }
+
+    .hero-banner1 .hero-content,
+    .hero-banner1 .nav-container {
+      width: 100%;
+    }
+
+    /* Absolute position for header elements */
+    .logo-container {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 20;
+    }
+
+    .main-nav {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      z-index: 20;
+      width: auto !important;
+    }
+    }
+
+    .container {
+      gap: 20px;
+      display: flex;
+    }
+
+    @media (max-width: 991px) {
+      .container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0px;
+      }
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      line-height: normal;
+      flex: 0 0 auto;
+      width: auto;
+      margin-left: 0px;
+    }
+
+    @media (max-width: 991px) {
+      .hero-content {
+        width: 100%;
+      }
+    }
+
+    .hero-text-container {
+      margin-top: -7px;
+      margin-right: -69px;
+      font-weight: 400;
+    }
+
+    @media (max-width: 991px) {
+      .hero-text-container {
+        max-width: 100%;
+      }
+    }
+
+    .brand-logo {
+      font-weight: normal;
+      padding-left: 30px;
+    }
+
+    .brand-primary {
+      color: rgba(0, 42, 72, 1);
+      font-size: 96px;
+      font-family: "Kolker Brush", -apple-system, Roboto, Helvetica, sans-serif;
+    }
+
+    @media (max-width: 991px) {
+      .brand-primary {
+        font-size: 40px;
+      }
+    }
+
+    .brand-tagline {
+      font-family: Alata, -apple-system, Roboto, Helvetica, sans-serif;
+      font-size: 20px;
+      color: rgba(0, 42, 72, 1);
+    }
+
+    .nav-container {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      line-height: normal;
+      flex: 1 1 auto;
+      width: auto;
+      margin-left: 20px;
+    }
+
+    @media (max-width: 991px) {
+      .nav-container {
+        width: 100%;
+      }
+    }
+
+    .main-nav {
+      display: flex;
+      margin-top: 34px;
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      font-family: Alata, -apple-system, Roboto, Helvetica, sans-serif;
+      font-size: 24px;
+      color: rgba(0, 42, 72, 1);
+      font-weight: 400;
+    }
+
+    @media (max-width: 991px) {
+      .main-nav {
+        max-width: 100%;
+      }
+    }
+
+    .nav-links {
+      align-self: end;
+      display: flex;
+      margin-right: 24px;
+      width: auto;
+      max-width: 100%;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+      flex-wrap: nowrap;
+    }
+
+    @media (max-width: 991px) {
+      .nav-links {
+        margin-right: 10px;
+      }
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: inherit;
+      white-space: nowrap;
+    }
+
+    .active {
+      flex-grow: 1;
+    }
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <header class="hero-banner1">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text-container">
+          <h1 class="brand-logo">
+            <span class="brand-primary">Pawfect</span>
+            <span class="brand-tagline">pets for best</span>
+          </h1>
+        </div>
+      </div>
+      <div class="nav-container">
+        <nav class="main-nav">
+          <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+            <i class="ti ti-menu-2"></i>
+          </button>
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="adopt.html" class="nav-link">Adopt</a></li>
+            <li><a href="contact.html" class="nav-link">Contact us</a></li>
+            <li><a href="login.html" class="nav-link">Login</a></li>
+            <li><a href="profile-edit.html" class="nav-link">Profile</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+
+
+
+  <main class="adopt-page">
+    <section class="hero-banner">
+      <header class="hero-header"></header>
+
+      <div class="whats-new-container">
+        <div class="whats-new-content">
+          <p class="whats-new-label">Whats new?</p>
+          <h2 class="whats-new-title">Take a look at some of our pets</h2>
+        </div>
+        <div class="search-container" style="margin-left: auto; margin-right: 20px;">
+          <input type="text" id="pet-search" placeholder="Search pets..."
+            style="padding: 10px; border-radius: 20px; border: 1px solid #ccc; width: 250px;">
+        </div>
+        <!-- <button class="view-more-btn">
+          <span><a href="detail.html">View more</a></span>
+          <img
+            src="https://cdn.builder.io/api/v1/image/assets/TEMP/9c732d670afbe63306402951e791378df6331520?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+            class="arrow-icon" alt="Arrow icon" />
+        </button> -->
+      </div>
+
+      <div id="dynamic-pets-container" class="pets-grid">
+        <!-- Pets will be rendered here via JS -->
+      </div>
+
+
+      <footer class="site-footer">
+        <div class="footer-container">
+          <div class="footer-top">
+            <div class="footer-logo">
+              <span class="logo-text">Pawfect</span>
+              <br />
+              <span class="logo-tagline">&nbsp</span>
+            </div>
+
+            <div class="footer-links">
+              <nav class="footer-nav">
+                <h4 class="footer-nav-title">Adopt</h4>
+                <ul class="footer-nav-list">
+                  <li><a href="#">Available Pets</a></li>
+                  <li><a href="#">Adoption Process</a></li>
+                  <li><a href="#">Adoption FAQs</a></li>
+                </ul>
+              </nav>
+
+              <nav class="footer-nav">
+                <h4 class="footer-nav-title">Blog</h4>
+                <ul class="footer-nav-list">
+                  <li><a href="#">Latest Posts</a></li>
+                  <li><a href="#">Community Posts</a></li>
+                  <li><a href="#">Popular Topics</a></li>
+                </ul>
+              </nav>
+
+              <nav class="footer-nav">
+                <h4 class="footer-nav-title">Company</h4>
+                <ul class="footer-nav-list">
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">Contact Us</a></li>
+                  <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms of Services</a></li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p class="copyright">© Pawfect 2025. All Right Reserved.</p>
+            <div class="social-media">
+              <a href="#"><img
+                  src="https://cdn.builder.io/api/v1/image/assets/TEMP/127690e6f636adad69c7ff491cf44141ff3019ab?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                  class="social-icon" alt="Social media icon" /></a>
+              <a href="#"><img
+                  src="https://cdn.builder.io/api/v1/image/assets/TEMP/559ffdea0a108fb8519e2cd547d9dbd6dab443b2?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                  class="social-icon" alt="Social media icon" /></a>
+              <a href="#"><img
+                  src="https://cdn.builder.io/api/v1/image/assets/TEMP/560e7b3936cb55536297fb6c5f1e241a1d1da4c4?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                  class="social-icon" alt="Social media icon" /></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const state = {};
+
+      let context = null;
+      let nodesToDestroy = [];
+      let pendingUpdate = false;
+
+      function destroyAnyNodes() {
+        // destroy current view template refs before rendering again
+        nodesToDestroy.forEach((el) => el.remove());
+        nodesToDestroy = [];
+      }
+
+      // Function to update data bindings and loops
+      // call update() when you mutate state and need the updates to reflect
+      // in the dom
+      function update() {
+        if (pendingUpdate === true) {
+          return;
+        }
+        pendingUpdate = true;
+
+        document.querySelectorAll("[data-el='div-1']").forEach((el) => {
+          el.setAttribute("space", 20);
+        });
+
+        document.querySelectorAll("[data-el='div-2']").forEach((el) => {
+          el.setAttribute("space", 20);
+        });
+
+        document.querySelectorAll("[data-el='div-3']").forEach((el) => {
+          el.setAttribute("space", 19);
+        });
+
+        destroyAnyNodes();
+
+        pendingUpdate = false;
+      }
+
+      // Update with initial state on first load
+      update();
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+/* Centralized Mobile Layout Fixes */
+
+@media (max-width: 991px) {
+
+    /* 1. Reset Container to Vertical Column */
+    .hero-banner .container,
+    .hero-banner1 .container {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+        position: relative !important;
+        padding-top: 140px !important;
+        /* Space for Fixed Nav + Logo */
+        gap: 0 !important;
+    }
+
+    /* 2. Reset Content Widths */
+    .hero-banner .hero-content,
+    .hero-banner .nav-container,
+    .hero-banner1 .hero-content,
+    .hero-banner1 .nav-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    /* 3. Navigation Logic (Fixed Top Bar) */
+    .mobile-menu-toggle {
+        display: none !important;
+        /* Hide hamburger */
+    }
+
+    /* Fixed Top Navigation Bar */
+    .nav-links {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        /* Single line */
+        justify-content: flex-start !important;
+        /* Start from left to prevent clipping */
+        align-items: center !important;
+
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100vw !important;
+        /* Force Full Viewport Width */
+        height: auto !important;
+        min-height: 60px !important;
+        max-width: none !important;
+
+        background-color: white !important;
+        padding: 5px 20px !important;
+        /* Side padding */
+        margin: 0 !important;
+        z-index: 9999 !important;
+        /* Max priority */
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+        gap: 20px !important;
+        /* Gap between items */
+
+        overflow-x: auto !important;
+        white-space: nowrap !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+        /* Fix for 50% shift */
+    }
+
+    /* Hide scrollbar */
+    .nav-links::-webkit-scrollbar {
+        height: 0px;
+        background: transparent;
+        display: none;
+    }
+
+    .nav-links li {
+        margin: 0 !important;
+        padding: 0 10px !important;
+        width: auto !important;
+        display: inline-block !important;
+        border: none !important;
+        list-style: none !important;
+        flex-shrink: 0 !important;
+    }
+
+    .nav-links li a {
+        display: inline-block !important;
+        font-size: 13px !important;
+        text-transform: uppercase !important;
+        padding: 10px 5px !important;
+        color: #003459 !important;
+        /* High contrast dark blue */
+        font-weight: 700 !important;
+        text-decoration: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    /* 4. Absolute Header Positioning (Logo) */
+
+    /* Logo Targets - Positioned below fixed nav */
+    .hero-text-container .brand-logo,
+    .logo-container,
+    .logo,
+    .brand-logo {
+        position: absolute !important;
+        top: 70px !important;
+        /* Below the 60px Nav Bar */
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        z-index: 10 !important;
+        margin: 0 !important;
+        width: auto !important;
+        padding: 0 !important;
+        text-align: center !important;
+    }
+
+    /* Ensure brand text size is readable but not huge */
+    .brand-primary {
+        font-size: 40px !important;
+    }
+
+    /* 5. Fix Specific Content Margins */
+    .hero-text-container {
+        margin-top: 20px !important;
+        margin-right: 0 !important;
+    }
+
+    /* 6. Image Sizing Fixes */
+    .hero-image,
+    .newsletter-image,
+    .contact-image,
+    .login-image,
+    .adoption-image {
+        max-width: 80% !important;
+        width: auto !important;
+        margin: 20px auto !important;
+        display: block !important;
+        height: auto !important;
+    }
+
+    .pet-card,
+    .featured-pet,
+    .pet-column {
+        max-width: 350px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Fix banner images on other pages */
+    .hero-image[style*="height"],
+    .banner-image {
+        height: auto !important;
+        max-height: 250px !important;
+    }
+}

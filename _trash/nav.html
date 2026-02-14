@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar and Logo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Kolker+Brush&display=swap" rel="stylesheet">
+  <style>
+    /* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+/* Hero Banner Section */
+.hero-banner {
+  background-color: rgba(236, 252, 213, 1);
+  align-self: stretch;
+  overflow: hidden;
+}
+
+@media (max-width: 991px) {
+  .hero-banner {
+    max-width: 100%;
+    margin-right: 5px;
+    padding-left: 20px;
+  }
+}
+
+.container {
+  gap: 20px;
+  display: flex;
+}
+
+@media (max-width: 991px) {
+  .container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0px;
+  }
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  line-height: normal;
+  width: 37%;
+  margin-left: 0px;
+}
+
+@media (max-width: 991px) {
+  .hero-content {
+    width: 100%;
+  }
+}
+
+.hero-text-container {
+  margin-top: -7px;
+  margin-right: -69px;
+  font-weight: 400;
+}
+
+@media (max-width: 991px) {
+  .hero-text-container {
+    max-width: 100%;
+  }
+}
+
+.brand-logo {
+  font-weight: normal;
+  padding-left: 30px;
+}
+
+.brand-primary {
+  color: rgba(0, 42, 72, 1);
+  font-size: 96px;
+  font-family: "Kolker Brush", -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+@media (max-width: 991px) {
+  .brand-primary {
+    font-size: 40px;
+  }
+}
+
+.brand-tagline {
+  font-family: Alata, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 20px;
+  color: rgba(0, 42, 72, 1);
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  line-height: normal;
+  width: 63%;
+  margin-left: 20px;
+}
+
+@media (max-width: 991px) {
+  .nav-container {
+    width: 100%;
+  }
+}
+
+.main-nav {
+  display: flex;
+  margin-top: 34px;
+  width: 100%;
+  flex-direction: column;
+  align-items: stretch;
+  font-family: Alata, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 24px;
+  color: rgba(0, 42, 72, 1);
+  font-weight: 400;
+}
+
+@media (max-width: 991px) {
+  .main-nav {
+    max-width: 100%;
+  }
+}
+
+.nav-links {
+  align-self: end;
+  display: flex;
+  margin-right: 24px;
+  width: 571px;
+  max-width: 100%;
+  align-items: stretch;
+  gap: 38px;
+  list-style: none;
+}
+
+@media (max-width: 991px) {
+  .nav-links {
+    margin-right: 10px;
+  }
+}
+
+.nav-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.active {
+  flex-grow: 1;
+}
+
+  </style>
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text-container">
+          <h1 class="brand-logo">
+            <span class="brand-primary">Pawfect</span>
+            <span class="brand-tagline">pets for best</span>
+          </h1>
+        </div>
+      </div>
+      <div class="nav-container">
+        <nav class="main-nav">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="adopt.html" class="nav-link">Adopt</a></li>
+            <li><a href="contact.html" class="nav-link">Contact us</a></li>
+            <li><a href="login.html" class="nav-link">Login</a></li>
+            <li><a href="profile-edit.html" class="nav-link">Profile</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+</body>
+</html>

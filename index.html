@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawfect - Pet Adoption</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="mobile-nav.css">
+  <link rel="stylesheet" href="mobile-layout.css">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Kolker+Brush&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="home">
+    <header class="hero-banner">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text-container">
+            <h1 class="brand-logo">
+              <span class="brand-primary">Pawfect</span>
+
+              <span class="brand-tagline">pets for best</span>
+            </h1>
+            <div class="hero-text">
+              <h2 class="hero-title">One more friend</h2>
+              <h3 class="hero-subtitle">Thousands more fun!</h3>
+              <p class="hero-description">
+                Having a pet means you have more joy, a new friend, a happy person
+                who will always be with you to have fun. We have 200+ different
+                pets that can meet your needs!
+              </p>
+              <button class="btn-primary" onclick="checkLogin(event, 'adopt.html')">Explore Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="nav-container">
+          <nav class="main-nav">
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+              <i class="ti ti-menu-2"></i>
+            </button>
+            <ul class="nav-links">
+              <li><a href="index.html" class="nav-link active">Home</a></li>
+              <li><a href="adopt.html" class="nav-link" onclick="checkLogin(event, 'adopt.html')">Adopt</a></li>
+              <!-- <li><a href="adopt.html" class="nav-link">Resources</a></li> -->
+              <li><a href="contact.html" class="nav-link">Contact us</a></li>
+              <li><a href="login.html" class="nav-link">Login</a></li>
+              <li><a href="profile-edit.html" class="nav-link">Profile</a></li>
+            </ul>
+          </nav>
+          <img
+            src="https://cdn.builder.io/api/v1/image/assets/TEMP/50c60a06a7161973de59677e788178362229c529?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+            class="hero-image" alt="Pet dog" />
+        </div>
+      </div>
+    </header>
+
+    <section class="adoption-process">
+      <div class="container">
+        <div class="adoption-info">
+          <div class="section-header">
+            <h2 class="section-title">How to Adopt Your New Friend</h2>
+            <p class="section-description">
+              Ready to bring home your new best friend? Explore, meet, adopt,
+              and start your journey of love and joy today!
+            </p>
+          </div>
+          <div class="steps-container">
+            <article class="step-card">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/68197404b305454ed3730093e57f6691510f2d3c?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="step-icon" alt="Find icon" />
+              <div class="step-content">
+                <h3 class="step-title">Find Your Match</h3>
+                <p class="step-description">
+                  Explore our website and find the perfect pet that steals your
+                  heart.
+                </p>
+              </div>
+            </article>
+            <article class="step-card">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/30a24e4eb0fd7d6a5e157139e089ef7cff6333cd?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="step-icon" alt="Meet icon" />
+              <div class="step-content">
+                <h3 class="step-title">Contact and Meet</h3>
+                <p class="step-description">
+                  Contact pet parent to meet the pet and see if it's a match.
+                </p>
+              </div>
+            </article>
+            <article class="step-card">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/1b4d080e5bf9eb25e922a65de88dd948af2277d0?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="step-icon" alt="Paperwork icon" />
+              <div class="step-content">
+                <h3 class="step-title">Complete Paperwork</h3>
+                <p class="step-description">
+                  Complete the application finalize adoption.
+                </p>
+              </div>
+            </article>
+            <article class="step-card">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/939066a525bb6d2b2147005cefbe143a4d098089?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="step-icon" alt="Home icon" />
+              <div class="step-content">
+                <h3 class="step-title">Take Them Home</h3>
+                <p class="step-description">
+                  Bring your new furry friend home and start making memories
+                  together!
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="adoption-image-container">
+          <img
+            src="https://cdn.builder.io/api/v1/image/assets/TEMP/4f6b28b83ba91da296d5a3e36dc8145cc7ad6928?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+            class="adoption-image" alt="Happy pet with owner" />
+        </div>
+      </div>
+    </section>
+
+    <section class="pets-showcase">
+      <div class="showcase-header">
+        <div class="showcase-title-container">
+          <h4 class="showcase-label">Whats new?</h4>
+          <h2 class="showcase-title">Take a look at some of our pets</h2>
+        </div>
+        <button class="btn-secondary">
+          <span class="btn-text" onclick="checkLogin(event, 'adopt.html')" style="cursor: pointer;"> View more</span>
+          <img
+            src="https://cdn.builder.io/api/v1/image/assets/TEMP/9c732d670afbe63306402951e791378df6331520?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+            class="btn-icon" alt="Arrow icon" />
+        </button>
+      </div>
+
+      <div class="pets-grid-container">
+        <div class="container">
+          <div class="featured-pet">
+            <article class="pet-card" onclick="checkLogin(event, 'detail.html')" style="cursor: pointer;">
+              <div class="pet-image-container">
+                <img src="images/a/image_2.jpg" class="pet-image" alt="Pomeranian White" />
+              </div>
+              <div class="pet-details">
+                <div class="pet-info">
+                  <h3 class="pet-name">Pomeranian White</h3>
+                  <div class="pet-attributes">
+                    <div class="pet-attribute">
+                      <span class="attribute-label">Gender:</span>
+                      <span class="attribute-value">Female</span>
+                    </div>
+                    <div class="pet-attribute">
+                      <span class="attribute-label">Age:</span>
+                      <span class="attribute-value">02 months</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="pets-row">
+            <div class="container">
+              <div class="pet-column">
+                <article class="pet-card" onclick="checkLogin(event, 'detail.html')" style="cursor: pointer;">
+                  <div class="pet-image-container">
+                    <img src="images/image_9.jpg" />
+                  </div>
+                  <div class="pet-details">
+                    <div class="pet-info">
+                      <h3 class="pet-name">Poodle Tiny Yellow</h3>
+                      <div class="pet-attributes">
+                        <div class="pet-attribute">
+                          <span class="attribute-label">Gender:</span>
+                          <span class="attribute-value">Female</span>
+                        </div>
+                        <div class="pet-attribute">
+                          <span class="attribute-label">Age:</span>
+                          <span class="attribute-value">02 months</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="pet-column">
+                <article class="pet-card" onclick="checkLogin(event, 'detail.html')" style="cursor: pointer;">
+                  <div class="pet-image-container">
+                    <div class="image-wrapper">
+                      <img src="images/a/image_3.jpg" />
+                      <!-- <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/51c09bcc4caaa1e347f0ef2ed69b9ee134b8b1a8?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a" class="pet-image-foreground" alt="Poodle Tiny Sepia" /> -->
+                    </div>
+                  </div>
+                  <div class="pet-details">
+                    <div class="pet-info">
+                      <h3 class="pet-name">Poodle Tiny Sepia</h3>
+                      <div class="pet-attributes">
+                        <div class="pet-attribute">
+                          <span class="attribute-label">Gender:</span>
+                          <span class="attribute-value">Male</span>
+                        </div>
+                        <div class="pet-attribute">
+                          <span class="attribute-label">Age:</span>
+                          <span class="attribute-value">02 months</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="pet-column">
+                <article class="pet-card" onclick="checkLogin(event, 'detail.html')" style="cursor: pointer;">
+                  <div class="pet-image-container">
+                    <div class="image-wrapper">
+                      <img src="images/a/image_4.jpg" />
+                      <!-- <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/6affcd28ecf7291a8c7745dd0cd16aeaf11efd74?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a" class="pet-image-foreground" alt="Alaskan Malamute Grey" /> -->
+                    </div>
+                  </div>
+                  <div class="pet-details">
+                    <div class="pet-info">
+                      <h3 class="pet-name">Alaskan Malamute Grey</h3>
+                      <div class="pet-attributes">
+                        <div class="pet-attribute">
+                          <span class="attribute-label">Gender:</span>
+                          <span class="attribute-value">Male</span>
+                        </div>
+                        <div class="pet-attribute">
+                          <span class="attribute-label">Age:</span>
+                          <span class="attribute-value">02 months</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="newsletter-section">
+      <img
+        src="https://cdn.builder.io/api/v1/image/assets/TEMP/5f575d27052e0620b15c87af022b492dd8628c3e?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+        class="newsletter-image" alt="Pet with owner" />
+      <div class="newsletter-content">
+        <div class="newsletter-header">
+          <h2 class="newsletter-title">
+            Subscribe to Our Newsletter for
+            <br />
+            Pet Updates and News!
+          </h2>
+          <p class="newsletter-description">
+            Stay in the loop with the latest updates! Join our newsletter to
+            receive news, event announcements, and heartwarming stories directly
+            to your inbox.
+          </p>
+        </div>
+        <form class="newsletter-form">
+          <div class="form-field">
+            <img
+              src="https://cdn.builder.io/api/v1/image/assets/TEMP/d72fb75f6e46385aaf28c5e6618711fb6e1052a9?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+              class="email-icon" alt="Email icon" />
+            <input type="email" placeholder="Type your email here..." class="email-input" />
+          </div>
+          <button type="submit" class="subscribe-button">Subscribe Now</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <h2 class="brand-logo-footer">
+              <span class="brand-primary-footer">Pawfect</span>
+              <br />
+              <span class="brand-tagline-footer">pets for best</span>
+            </h2>
+          </div>
+          <div class="footer-links">
+            <div class="footer-links-column">
+              <h3 class="footer-category">Adopt</h3>
+              <ul class="footer-menu">
+                <li><a href="#" class="footer-link">Available Pets</a></li>
+                <li><a href="#" class="footer-link">Adoption Process</a></li>
+                <li><a href="#" class="footer-link">Adoption FAQs</a></li>
+              </ul>
+            </div>
+            <div class="footer-links-column">
+              <h3 class="footer-category">Blog</h3>
+              <ul class="footer-menu">
+                <li><a href="#" class="footer-link">Latest Posts</a></li>
+                <li><a href="#" class="footer-link">Community Posts</a></li>
+                <li><a href="#" class="footer-link">Popular Topics</a></li>
+              </ul>
+            </div>
+            <div class="footer-links-column">
+              <h3 class="footer-category">Company</h3>
+              <ul class="footer-menu">
+                <li><a href="#" class="footer-link">About Us</a></li>
+                <li><a href="#" class="footer-link">Contact Us</a></li>
+                <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                <li><a href="#" class="footer-link">Terms of Services</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="copyright">© Pawfect 2025. All Right Reserved.</p>
+          <div class="social-media">
+            <a href="#" class="social-link"><img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/127690e6f636adad69c7ff491cf44141ff3019ab?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="social-icon" alt="Facebook" /></a>
+            <a href="#" class="social-link"><img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/7a97318866a37079c1a70245e2209ff68d6ffb68?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="social-icon" alt="Twitter" /></a>
+            <a href="#" class="social-link"><img
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/560e7b3936cb55536297fb6c5f1e241a1d1da4c4?placeholderIfAbsent=true&apiKey=b0bae7ce35c343848900da82d6d2e71a"
+                class="social-icon" alt="Instagram" /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

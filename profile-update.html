@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawfect - Change Password</title>
+  <link rel="stylesheet" href="profile-update.css" />
+  <link rel="stylesheet" href="mobile-nav.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Kolker+Brush&family=Kokoro&display=swap"
+    rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, Roboto, Helvetica, sans-serif;
+    }
+
+    /* Hero Banner Section */
+    .hero-banner {
+      background-color: rgba(236, 252, 213, 1);
+      align-self: stretch;
+      overflow: hidden;
+    }
+
+    @media (max-width: 991px) {
+      .hero-banner {
+        max-width: 100%;
+        margin-right: 5px;
+        padding-left: 20px;
+      }
+    }
+
+    .container {
+      gap: 20px;
+      display: flex;
+    }
+
+    @media (max-width: 991px) {
+      .container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0px;
+      }
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      line-height: normal;
+      width: 37%;
+      margin-left: 0px;
+    }
+
+    @media (max-width: 991px) {
+      .hero-content {
+        width: 100%;
+      }
+    }
+
+    .hero-text-container {
+      margin-top: -7px;
+      margin-right: -69px;
+      font-weight: 400;
+    }
+
+    @media (max-width: 991px) {
+      .hero-text-container {
+        max-width: 100%;
+      }
+    }
+
+    .brand-logo {
+      font-weight: normal;
+      padding-left: 30px;
+    }
+
+    .brand-primary {
+      color: rgba(0, 42, 72, 1);
+      font-size: 96px;
+      font-family: "Kolker Brush", -apple-system, Roboto, Helvetica, sans-serif;
+    }
+
+    @media (max-width: 991px) {
+      .brand-primary {
+        font-size: 40px;
+      }
+    }
+
+    .brand-tagline {
+      font-family: Alata, -apple-system, Roboto, Helvetica, sans-serif;
+      font-size: 20px;
+      color: rgba(0, 42, 72, 1);
+    }
+
+    .nav-container {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      line-height: normal;
+      width: 63%;
+      margin-left: 20px;
+    }
+
+    @media (max-width: 991px) {
+      .nav-container {
+        width: 100%;
+      }
+    }
+
+    .main-nav {
+      display: flex;
+      margin-top: 34px;
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      font-family: Alata, -apple-system, Roboto, Helvetica, sans-serif;
+      font-size: 24px;
+      color: rgba(0, 42, 72, 1);
+      font-weight: 400;
+    }
+
+    @media (max-width: 991px) {
+      .main-nav {
+        max-width: 100%;
+      }
+    }
+
+    .nav-links {
+      align-self: end;
+      display: flex;
+      margin-right: 24px;
+      width: 571px;
+      max-width: 100%;
+      align-items: stretch;
+      gap: 38px;
+      list-style: none;
+    }
+
+    @media (max-width: 991px) {
+      .nav-links {
+        margin-right: 10px;
+      }
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: inherit;
+    }
+  </style>
+
+</head>
+
+<body>
+  <div class="page-container">
+    <!-- <header class="site-header">
+        <div class="logo-container">
+          <div class="logo">
+            <span class="logo-text-fancy">Pawfect</span>
+            <span class="logo-text-separator"></span>
+            <span class="logo-text-tagline">pets for best</span>
+          </div>
+        </div>
+        <nav class="main-navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="adopt.html" class="nav-link">Adopt</a>
+          <a href="adopt.html" class="nav-link">Resources</a>
+          <a href="contact.html" class="nav-link">Contact us</a>
+        </nav>
+        <div class="mobile-menu-toggle">
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="menu-icon"
+              viewBox="0 0 24 24"
+              stroke-width="2"
+              stroke="currentColor"
+              fill="none"
+            >
+              <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </div>
+        </div>
+      </header> -->
+    <header class="hero-banner">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text-container">
+            <h1 class="brand-logo">
+              <span class="brand-primary">Pawfect</span>
+              <span class="brand-tagline">pets for best</span>
+            </h1>
+          </div>
+        </div>
+        <div class="nav-container">
+          <nav class="main-nav">
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+              <i class="ti ti-menu-2"></i>
+            </button>
+            <ul class="nav-links">
+              <li><a href="index.html" class="nav-link">Home</a></li>
+              <li><a href="adopt.html" class="nav-link">Adopt</a></li>
+              <li><a href="contact.html" class="nav-link">Contact us</a></li>
+              <li><a href="login.html" class="nav-link">Login</a></li>
+              <li><a href="profile-edit.html" class="nav-link active">Profile</a></li>
+            </ul>
+          </nav>
+
+        </div>
+      </div>
+    </header>
+
+    <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/420d788105d5d5ddec2f6cf4d879d1627d118be0"
+      alt="Profile banner" class="hero-image" />
+
+    <nav class="profile-navigation">
+      <a href="profile-edit.html" class="profile-nav-link">Profile</a>
+      <!-- <a href="list.html" class="profile-nav-link">List pet</a> -->
+      <!-- <a href="#" class="profile-nav-link">Enquiries</a> -->
+      <!-- <a href="address.html" class="profile-nav-link">Your address</a> -->
+    </nav>
+
+    <main class="main-content">
+      <section class="password-change-section">
+        <h1 class="section-title">Change &amp; Update Password</h1>
+        <p class="section-description">
+          Please fill this information. It will help us to know about you.
+        </p>
+        <form class="password-form">
+          <div class="form-fields">
+            <div class="form-group">
+              <label class="form-label">
+                <span>Current Password</span>
+                <span class="required-indicator">*</span>
+              </label>
+              <input type="password" class="form-input" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">
+                <span>New Password</span>
+                <span class="required-indicator">*</span>
+              </label>
+              <input type="password" class="form-input" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">
+                <span>Retype New Password</span>
+                <span class="required-indicator">*</span>
+              </label>
+              <input type="password" class="form-input" required />
+            </div>
+          </div>
+          <button type="submit" class="submit-button">
+            Save &amp; Update
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-logo-section">
+          <div class="logo footer-logo">
+            <span class="logo-text-fancy">Pawfect</span>
+            <span class="logo-text-separator"></span>
+            <span class="logo-text-tagline">pets for best</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3 class="footer-heading">Adopt</h3>
+            <div class="footer-links-group">
+              <a href="#" class="footer-link">Available Pets</a>
+              <a href="#" class="footer-link">Adoption Process</a>
+              <a href="#" class="footer-link">Adoption FAQs</a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-heading">Blog</h3>
+            <div class="footer-links-group">
+              <a href="#" class="footer-link">Latest Posts</a>
+              <a href="#" class="footer-link">Community Posts</a>
+              <a href="#" class="footer-link">Popular Topics</a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-heading">Company</h3>
+            <div class="footer-links-group">
+              <a href="#" class="footer-link">About Us</a>
+              <a href="#" class="footer-link">Contact Us</a>
+              <a href="#" class="footer-link">Privacy Policy</a>
+              <a href="#" class="footer-link">Terms of Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© Pawfect 2025. All Right Reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+              class="social-icon">
+              <path
+                d="M16.5 2.25H7.5C6.10807 2.25149 4.77358 2.80509 3.78933 3.78933C2.80509 4.77358 2.25149 6.10807 2.25 7.5V16.5C2.25149 17.8919 2.80509 19.2264 3.78933 20.2107C4.77358 21.1949 6.10807 21.7485 7.5 21.75H16.5C17.8919 21.7485 19.2264 21.1949 20.2107 20.2107C21.1949 19.2264 21.7485 17.8919 21.75 16.5V7.5C21.7485 6.10807 21.1949 4.77358 20.2107 3.78933C19.2264 2.80509 17.8919 2.25149 16.5 2.25ZM12 16.5C11.11 16.5 10.24 16.2361 9.49993 15.7416C8.75991 15.2471 8.18314 14.5443 7.84254 13.7221C7.50195 12.8998 7.41283 11.995 7.58647 11.1221C7.7601 10.2492 8.18868 9.44736 8.81802 8.81802C9.44736 8.18868 10.2492 7.7601 11.1221 7.58647C11.995 7.41283 12.8998 7.50195 13.7221 7.84254C14.5443 8.18314 15.2471 8.75991 15.7416 9.49993C16.2361 10.24 16.5 11.11 16.5 12C16.4988 13.1931 16.0243 14.337 15.1806 15.1806C14.337 16.0243 13.1931 16.4988 12 16.5ZM17.625 7.5C17.4025 7.5 17.185 7.43402 17 7.3104C16.815 7.18679 16.6708 7.01109 16.5856 6.80552C16.5005 6.59995 16.4782 6.37375 16.5216 6.15552C16.565 5.93729 16.6722 5.73684 16.8295 5.5795C16.9868 5.42217 17.1873 5.31502 17.4055 5.27162C17.6238 5.22821 17.85 5.25049 18.0555 5.33564C18.2611 5.42078 18.4368 5.56498 18.5604 5.74998C18.684 5.93499 18.75 6.1525 18.75 6.375C18.75 6.67337 18.6315 6.95952 18.4205 7.1705C18.2095 7.38147 17.9234 7.5 17.625 7.5ZM15 12C15 12.5933 14.8241 13.1734 14.4944 13.6667C14.1648 14.1601 13.6962 14.5446 13.148 14.7716C12.5999 14.9987 11.9967 15.0581 11.4147 14.9424C10.8328 14.8266 10.2982 14.5409 9.87868 14.1213C9.45912 13.7018 9.1734 13.1672 9.05764 12.5853C8.94189 12.0033 9.0013 11.4001 9.22836 10.8519C9.45542 10.3038 9.83994 9.83524 10.3333 9.50559C10.8266 9.17595 11.4067 9 12 9C12.7956 9 13.5587 9.31607 14.1213 9.87868C14.6839 10.4413 15 11.2044 15 12Z"
+                fill="#003459"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M23.0308 7.28056L20.2277 10.0837C19.6614 16.6481 14.1255 21.7499 7.50017 21.7499C6.13892 21.7499 5.01673 21.5343 4.16454 21.1087C3.47736 20.7646 3.19611 20.3962 3.12579 20.2912C3.0631 20.1972 3.02246 20.0902 3.00692 19.9782C2.99138 19.8663 3.00133 19.7523 3.03604 19.6448C3.07075 19.5372 3.12931 19.4389 3.20735 19.3572C3.2854 19.2754 3.3809 19.2124 3.48673 19.1727C3.51111 19.1634 5.75923 18.2999 7.18704 16.6565C6.39522 16.0055 5.70399 15.241 5.13579 14.3877C3.97329 12.6618 2.67204 9.66369 3.07329 5.18337C3.08601 5.04101 3.13915 4.90525 3.22644 4.79207C3.31373 4.67889 3.43154 4.59301 3.566 4.54454C3.70047 4.49608 3.84598 4.48704 3.9854 4.51851C4.12483 4.54997 4.25236 4.62061 4.35298 4.72212C4.38579 4.75494 7.47298 7.82525 11.2474 8.82087V8.24994C11.2459 7.65124 11.3643 7.05831 11.5955 6.50606C11.8267 5.95381 12.1661 5.45341 12.5936 5.03431C13.0088 4.61968 13.5029 4.29241 14.0466 4.07182C14.5904 3.85123 15.1728 3.74178 15.7595 3.74994C16.5466 3.7577 17.3183 3.96899 17.9996 4.36325C18.6808 4.75752 19.2485 5.32135 19.6474 5.99994H22.5002C22.6486 5.99982 22.7937 6.04374 22.9172 6.12615C23.0406 6.20855 23.1368 6.32573 23.1936 6.46284C23.2504 6.59996 23.2653 6.75085 23.2363 6.89642C23.2073 7.04198 23.1358 7.17567 23.0308 7.28056Z"
+                fill="#003459"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+  </div>
+  </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

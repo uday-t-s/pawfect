@@ -1,0 +1,88 @@
+/* Header Styles */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffffff;
+  }
+  
+  /* Logo Styles */
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .logo-text {
+    font-family: "Kolker Brush", cursive;
+    font-size: 96px;
+    color: #002a48;
+    line-height: 1;
+    margin: 0;
+  }
+  
+  .logo-tagline {
+    font-family: "Alata", sans-serif;
+    font-size: 20px;
+    color: #002a48;
+    margin-top: -10px;
+    margin: -10px 0 0 0;
+  }
+  
+  /* Navigation Styles */
+  .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .nav-link {
+    font-family: "Alata", sans-serif;
+    font-size: 24px;
+    color: #002a48;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .mobile-menu-button {
+    display: none;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 991px) {
+    .main-nav {
+      gap: 20px;
+    }
+  
+    .nav-link {
+      font-size: 20px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .logo-text {
+      font-size: 60px;
+    }
+  
+    .logo-tagline {
+      font-size: 16px;
+    }
+  
+    .nav-link {
+      display: none;
+    }
+  
+    .mobile-menu-button {
+      display: block;
+    }
+  
+    .mobile-menu-button i {
+      font-size: 24px;
+      color: #002a48;
+    }
+  }
+--------------------------
